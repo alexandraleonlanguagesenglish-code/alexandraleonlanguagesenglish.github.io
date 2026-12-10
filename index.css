@@ -1,0 +1,75 @@
+/*
+  index.css — hoja de referencia
+  --------------------------------
+  Este export de la página viene en un formato "bundler" (una sola página
+  autocontenida: index.html incluye las fuentes, imágenes y vídeos ya
+  empaquetados dentro del propio archivo para que funcione sin conexión
+  y sin archivos sueltos). Por eso los estilos reales ya están embebidos
+  dentro de index.html y la página NO carga este archivo .css.
+
+  Este archivo se entrega solo como referencia/documentación de los
+  estilos personalizados usados, por si en el futuro quieres editarlos
+  o moverlos a un sitio hecho a mano. Para cambiar el diseño real,
+  edita directamente index.html.
+*/
+
+/* Fuentes utilizadas */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 500 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/bricolagegrotesque/v10/3y9K6as8bTXq_nANBjzKo3IeZx8z6up5BeSl9D4dj_x9PpZBMlGHInHEVA.woff2) format('woff2');
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q.woff2) format('woff2');
+}
+
+/* Estilos base y componentes de la landing */
+body {
+  margin: 0;
+  font-family: 'DM Sans', system-ui, sans-serif;
+  color: #2B1D4E;
+  background: #FBF6F1;
+}
+
+a.cta {
+  transition: filter .15s;
+}
+a.cta:hover {
+  filter: brightness(1.07);
+}
+a.cta:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #6A4BC0;
+  outline-offset: 3px;
+}
+
+details > summary {
+  list-style: none;
+  cursor: pointer;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details[open] .plus {
+  transform: rotate(45deg);
+}
+.plus {
+  transition: transform .15s;
+}
+
+/* Paleta de colores usada en la página */
+:root {
+  --color-fondo-crema: #FBF6F1;
+  --color-morado-oscuro: #2B1D4E;
+  --color-morado-medio: #6A4BC0;
+  --color-morado-claro: #EBE4F8;
+  --color-texto-claro: #DDD4F2;
+  --color-acento-amarillo: #FFC93C;
+}
